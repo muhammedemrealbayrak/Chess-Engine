@@ -1,1 +1,3 @@
 # Chess-Engine
+
+İlk önce bitboard mimarisini denedim.Her olasılığı hesaplamak için gereksiz yere kullanılabilecek olan for döngüleri yerine daha optimal olan hem süreden hem de gereksiz ram tahsisinden kurtaran bu V8 motorunu kullandım.Hamle generatorünü tanımladım ve piyon-kale-vezir-fil-at-şah için.Satranç yapay zekası için mcts yerine minimax kullandım.At-fil-vezir-şah-kale gibi taşlarımızın yanlış konumlarına -100 ila 100 arasında değerlendirmeler yaptık.Double piyon ve atın kenarda kalması gibi elimizdeki taşlar rakip ile eşit olabilir ama pozisyon değerlendirmesi için bir pst kullandım.Pozisyon değerlendirmesine göre fedaları alıp almamasını satranç motoruna öğrettim.Sonuçta 4 hamle ilerisini tahmin edebilen kendine path yapabilen bir motor oldu.
